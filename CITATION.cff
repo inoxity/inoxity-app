@@ -1,0 +1,20 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: Inoxity App
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Rachael
+    family-names: Kee
+  - given-names: Laasya
+    family-names: Madgula
+  - given-names: Elija
+    family-names: Carpenter
+repository-code: 'https://github.com/inoxity/inoxity-app'
+url: 'https://www.inoxity.org/'
+repository: 'https://github.com/inoxity/inoxity-dashboard'
+license: BSD-3-Clause
